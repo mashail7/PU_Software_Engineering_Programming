@@ -26,4 +26,4 @@ Software Engineering
 
 ---
 
-> This folder is part of the [PU_SOFTWARE_ENGINEERING_PROGRAMMING](..) repository and is used for educational purposes, containing my solutions to exercises and assignments completed during my studies.
+> This folder is part of the [PU_Software_Engineering_Programming](..) repository and is used for educational purposes, containing my solutions to exercises and assignments completed during my studies.
