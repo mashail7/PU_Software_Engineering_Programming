@@ -1,0 +1,166 @@
+<!-- Демонстрация само със текст -->
+
+<!DOCTYPE html> <!-- Поясняснява версията HTML 5 -->
+<html lang="en"> <!-- за Screen readers , SEO, стилизиране за различни езици -->
+<head>
+	<meta charset="UTF-8"> <!-- Разпознаване на кирилица, символи и емоджита -->
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- Грижи се заправилното показване на страниците при различните устройста -->
+
+	<title>Title</title>
+
+	<link rel="icon" type="image/jpg" href="../images/01.jpg">
+
+</head>
+<body>
+
+<p>Hello world!</p>
+
+<!-- lorem + tab -->
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eaque explicabo facilis natus necessitatibus numquam suscipit voluptas. Ad cumque dignissimos est eveniet fuga fugit nesciunt porro praesentium sequi. Dolorem, nam quo!</p>
+
+<br> <!-- нов ред -->
+
+
+<h1>Заглавие</h1>
+<h2>Заглавие</h2>
+<h3>Заглавие</h3>
+<h4>Заглавие</h4>
+<h5>Заглавие</h5>
+<h6>Заглавие</h6>
+
+<!--Коментари (Ctrl + /)-->
+
+<p>This is <b>bold</b> text</p>
+<p>This is <i>italic</i> text</p>
+<p>This is <u>underlined</u> text</p>
+<p>This is <small>small</small> text</p>
+<p>This is <big>big</big> text</p>
+<p>This is <sub>subscript</sub></p>
+<p>This is <sup>superscript</sup></p>
+<p>This is <del>deleted</del> text</p>
+<p>This is <mark>marked</mark> text</p>
+<pre>Неформатиран    текст</pre>
+
+
+<!-- Семантични тагове -->
+<p>Цената е <span>20</span><sub>евро</sub></p>
+
+<!-- Структурни -->
+<header></header>
+<nav></nav>
+<main>
+	<section>
+		<!-- за блоково групиране, основен структурен таг -->
+		<div></div><div></div><div></div>
+	</section>
+</main>
+<aside></aside>
+<footer></footer>
+
+<hr>
+
+<a href="https://google.com" target="_blank" title="Go to Google">Google</a>
+
+<!-- Демо с конкретен път, релативен, папка напред и папка назад -->
+<a href="D:\Дисциплини\Уеб Програмиране\За Davinci Lab\Модул 1_HTML\Модул 1_01\page2.html">Page 2</a>
+<a href="page2.html">Page 2</a>
+
+<!-- Самозатварящ се таг -->
+<!-- alt за SEO и Screen readers -->
+<!-- Демо само с width и само с height, както и с двете, БЕЗ PX -->
+<img src="Images/13.jpg" alt="Това е Симба, той е коледна елха" width="400" height="300">
+
+
+<video controls muted autoplay loop src="Videos/video.mp4" width="200"></video>
+
+
+<!-- Листи -->
+<ul>
+	<li>item</li>
+	<li>item</li>
+	<li>item</li>
+</ul>
+
+<ol>
+	<li>item</li>
+	<li>item</li>
+	<li>item</li>
+</ol>
+
+<!-- Таблици -->
+<table>
+	<thead><tr><th>Продукт</th><th>Мерна единица</th><th>Ед. цена</th><th>Количество</th><th>Общо</th></tr></thead>
+	<tbody>
+	<tr><td>Ябълки</td><td rowspan="2">кг</td><td>3</td><td>1</td><td>3</td></tr>
+	<tr><td>Круши</td><td>4</td><td>2</td><td>8</td></tr>
+	</tbody>
+	<tfoot><tr><td colspan="4"></td><td>11</td></tr></tfoot>
+</table>
+
+<form action="">
+	<div>
+		<label for="name-input">Name</label>
+		<input id="name-input" name="name" required type="text">
+	</div>
+
+	<div>
+		<label for="number-input">Number</label>
+		<input id="number-input" name="number" type="number" min="0" max="10" step="2" placeholder="Number">
+	</div>
+
+	<div>
+		<label for="email-input">Email</label>
+		<input id="email-input" name="email" type="email" placeholder="Email" autocomplete="email">
+	</div>
+
+	<div>
+		<label for="password-input">Password</label>
+		<input id="password-input" name="password" type="password" placeholder="Password" required minlength="8" maxlength="12">
+	</div>
+
+	<div>
+		<label for="date-input">Date</label>
+		<input id="date-input" name="date" type="date">
+	</div>
+
+	<div>
+		<label for="time-input">Time</label>
+		<input id="time-input" name="time" type="time">
+	</div>
+
+	<div>
+		<label for="datetime-input">Date & Time</label>
+		<input id="datetime-input" name="datetime" type="datetime-local">
+	</div>
+
+	<div>
+		<label for="range-input">Range</label>
+		<input id="range-input" name="range" type="range" min="1" max="5">
+	</div>
+
+	<div>
+		<label for="file-input">File</label>
+		<input id="file-input" name="file" type="file">
+	</div>
+
+	<div>
+		<input id="checkbox" name="checkbox" type="checkbox">
+		<label for="checkbox">Checkbox</label>
+	</div>
+
+	<div>
+		<label for="message">Message</label>
+		<br>
+		<textarea id="message" name="message" cols="50" rows="5"></textarea>
+	</div>
+
+	<br>
+
+	<input type="reset"></input>
+	<button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
