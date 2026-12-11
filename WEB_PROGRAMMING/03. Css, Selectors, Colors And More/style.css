@@ -1,0 +1,257 @@
+* {
+    /*    Достъпва всички елементи */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    color: red;
+    /*    Достъп до всички елементи с този таг */
+}
+
+#id {
+    /*    Достъп до конкретен елемент */
+}
+
+.class {
+    /*    Достъп до група елементи */
+}
+
+/* таг < class < id < !important */
+
+/* Color picker
+С думи: + лесна четимост на кода
+        - малко налични цветове (147)
+        => при разработка и за черно/бяло
+
+HEX (16ична): + бързо за писане (#000 и #000000)
+              + лесен контрол върху цвета RGB
+              + поддържка от Photoshop и Figma
+              - затруднена четимост
+
+RGB / RGBA: + контрол върху алфа (прозрачност)
+            + лесен контрол върху цвета RGB
+            - дълъг за изписване
+            - затруднена четимост
+
+HSL/HSLA (Hue, Saturation%, Lightness%, Alpha)
+         (Тон, Наситеност%, Осветеност%, Прозрчност)
+    Тон – 0 ... 360 deg
+          0 и 360 – червено
+          120 – зелено
+          240 – синьо
+    Наситеност – 0 ... 100%
+          0% – черно-бяло
+          100% – наситени цветове
+    Осветеност – 0 ... 100%
+          0% – изцяло черно
+          50% – нормалните цветове
+          100% изцяло бяло
+    Прозрачност – .0 ... 1
+          0 – напълно прозрчно
+          1 – напълно плътно
+    + лесен за контрол върху Наситеност, Осветеност
+    + лесен за създаване на различни палитри/версии
+    - труден за начинаещи
+*/
+
+p {
+    /* FONT правила */
+
+    /* Fallback верига (по подразбиране, ако не е намерен задаения */
+    font-family: Arial, serif;
+    /* serif, sans-serif, monospace, cursive */
+
+
+    /* Размера на html по подразбиране е 16 px, да не се пада под него! */
+    /* Задаване на px размер на body при %, rem & em */
+    font-size: 20px;
+    /* rem пъти спрямо root => html (обясни защо) */
+    /* em пъти спрямо родителя */
+    /* % от размера на html */
+
+
+    font-weight: normal;
+    /* lighter | light | normal | bold | bolder | 100 ... 900 */
+
+
+    font-style: normal;
+    /* normal | italic */
+
+    /* Комбинирано изписване */
+    font: normal normal 16px Arial, sans-serif;
+    /*    style  weight size font family */
+
+
+
+    /* TEXT правила */
+    /*font-* — свойства за самите букви/символи като графични обекти
+               (кой шрифт, колко голям, колко дебел)
+
+      text-* — свойства за подредбата и декорацията на текста като блок
+               (подравняване, разстояния, декорации)*/
+
+    text-align: left;
+    /* left | right | center | justify */
+
+
+    text-decoration: none;
+    /* none | underline | overline | line-through */
+
+    /* Комбинирано изписване */
+    text-decoration: line-through wavy black;
+    /* solid | double | dotted | dashed | wavy */
+
+
+    text-transform: uppercase;
+    /* uppercase | lowercase | capitalize */
+
+
+    text-shadow: 2px 2px 1px black;
+    /*           X   Y   BLUR цвят */
+    /* text-shadow: 0 0 10px red, 0 0 20px orange; */
+
+
+    /* Отдтъп от първи ред */
+    text-indent: 40px;
+
+
+    /* Разтояние между буквите */
+    letter-spacing: 20px;
+    /* По подразбиране – 0 */
+
+
+    /* Отстояние между думите */
+    word-spacing: 50px;
+
+
+    /* Височина на всеки ред */
+    /* Препоръчително в множител, а не пиксели,
+       за да се запазва пропорцията при промяна на font-size */
+    line-height: 1.5;
+}
+
+li {
+    list-style-type: none;
+    /* none | disc | circle | square
+                                 decimal | decimal-leading-zero | lower-roman | upper-roman
+                                 lower-latin | upper-latin | lower-greek | armenian | georgian */
+}
+
+span {
+    /* ПРИ ИНЛАЙН ЕЛЕМЕНТИТЕ СЕ ИГНОРИРА margin-top и margin-bottom */
+    display: inline-block;
+
+    background: #0ea5e9;
+
+    /* Отстояние от границата на елемента към външните елементи */
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px;
+    /* 1 стойност: всички страни
+       2 стойности: горе/долу  ляво/дясно
+       3 стойности: горе  ляво/дясно  долу
+       4 стойности: горе дясно долу ляво (по часовниковата стрелка) */
+
+
+    /* Отстояние от грниацата към съдържанието/текста */
+    padding: 20px;
+
+    /* BORDER — граница, вътрешна за елемента (заема място от layout-а) */
+    border-width: 3px;
+    border-style: solid;
+    /* solid | dashed | dotted | double | groove | ridge | inset | outset | none */
+    border-color: black;
+
+    /* Комбинирано изписване */
+    border: 3px solid black;
+
+    /* border-radius — заобляне на ъглите */
+    border-radius: 10px;
+    /* всички ъгли, 50% за елипса/кръг */
+    border-radius: 10px 20px;
+    /* горе-ляво/долу-дясно   горе-дясно/долу-ляво */
+
+    /* Поотделно (пълно име) */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+/* DISPLAY, РАЗМЕРИ И ПОЗИЦИИ */
+
+div {
+    display: inline-block;
+    /* none | inline | block | inline-block */
+    width: 100px;
+    /* px | % | vw | vh | calc() */
+    height: 100px;
+    background-color: #0ea5e9;
+
+    visibility: visible;
+    /* hidden | visible */
+
+    overflow: auto;
+    /* auto | scroll | visible */
+    overflow-x: auto;
+    /* auto | scroll | visible */
+    overflow-y: auto;
+    /* auto | scroll | visible */
+
+    position: sticky;
+    /* static/inherit | absolute | fixed | sticky */
+    top: 50px;
+    left: 100px;
+}
+
+main {
+    display: inline-block;
+    background-color: yellow;
+    width: 600px;
+    height: 300px;
+
+    /* max/min-width/height */
+    max-width: 80vw;
+    min-height: 66vh;
+
+    /* Трябва родителя или да е relative или absolute/fixed */
+    position: relative;
+}
+
+/* ПОЗИЦИИ – всеки div получава top: 50px; left: 100px; от правилото за div */
+
+.static {
+    position: static;
+    /* по подразбиране – top/left НЕ работят */
+}
+
+.relative {
+    position: relative;
+    /* мести се спрямо своето нормално място */
+}
+
+.absolute {
+    position: absolute;
+    /* спрямо родителя с position: relative (main) */
+    top: auto;
+    left: auto;
+    right: 20px;
+    bottom: 20px;
+}
+
+.fixed {
+    position: fixed;
+    /* спрямо прозореца, не мърда при скрол */
+    top: auto;
+    left: auto;
+    right: 20px;
+    bottom: 20px;
+}
+
+.sticky {
+    position: sticky;
+    /* залепва на 50px от горния край при скрол, докато родителят е видим */
+}
