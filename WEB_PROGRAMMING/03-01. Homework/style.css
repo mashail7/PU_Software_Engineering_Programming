@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    background-color: #124e6f;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+nav {
+    background-color: #08a2e5;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    background-color: white;
+    color: #124e6f;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+}
+
+.articles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    max-width: 780px;
+    margin: 20px auto;
+}
+
+.card {
+    width: 50%;
+    min-height: 210px;
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+}
+
+.card1 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("article1.jpg");
+}
+
+.card2 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("article2.jpg");
+}
+
+.card h2 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.card p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: white;
+    color: #124e6f;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.contact {
+    width: 450px;
+    margin: 50px auto;
+}
+
+.contact h2 {
+    text-align: center;
+    color: #124e6f;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #08a2e5;
+}
+
+form {
+    background: linear-gradient(to bottom, #124e6f, #08a2e5);
+    padding: 25px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+.rating {
+    margin: 12px 0 18px 0;
+}
+
+.rating label {
+    margin: 0 6px;
+}
+
+.recommend {
+    margin-bottom: 18px;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+    color: #124e6f;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #124e6f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.top-btn {
+    position: absolute;
+    right: 20px;
+    bottom: 10px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+}
