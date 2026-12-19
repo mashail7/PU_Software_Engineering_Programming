@@ -1,0 +1,368 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 12px;
+	background: #f2f2f2;
+	color: #222;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	line-height: 1.4;
+}
+
+h1, h2, h3, p {
+	margin: 0;
+}
+
+img {
+	display: block;
+	width: 100%;
+	object-fit: cover;
+}
+
+header,
+footer,
+.top-section,
+.hero,
+.promo,
+.row,
+.product-info {
+	overflow: hidden;
+}
+
+.container {
+	width: 960px;
+	margin: 0 auto;
+}
+
+.box {
+	background: #fff;
+	border: 1px solid #ddd;
+}
+
+.subtitle {
+	color: #555;
+	font-size: 13px;
+}
+
+.button {
+	display: inline-block;
+	padding: 8px 16px;
+	background: #33628a;
+	color: #fff;
+	font-size: 13px;
+	text-decoration: none;
+}
+
+.button:hover {
+	background: #274d6e;
+}
+
+header,
+footer {
+	background: #33628a;
+	color: #fff;
+	padding: 14px 18px;
+	font-size: 13px;
+}
+
+header {
+	margin-bottom: 12px;
+}
+
+header a,
+footer a {
+	color: #fff;
+	text-decoration: underline;
+	margin-left: 14px;
+}
+
+.logo,
+.footer-left {
+	float: left;
+}
+
+.logo {
+	font-size: 18px;
+	font-weight: bold;
+}
+
+nav,
+.footer-right {
+	float: right;
+}
+
+nav {
+	padding-top: 3px;
+}
+
+.categories,
+.hero,
+.promo,
+.benefit-box,
+.product-col {
+	margin-bottom: 12px;
+}
+
+.hero,
+.promo {
+	float: left;
+	width: 66%;
+	padding: 20px;
+}
+
+.hero-text,
+.promo-text {
+	float: left;
+	width: 46%;
+}
+
+.hero-img,
+.promo-img {
+	float: right;
+	width: 52%;
+}
+
+.hero-img img,
+.promo-img img {
+	height: 180px;
+}
+
+.hero-text {
+	padding-top: 12px;
+}
+
+.hero-text h1 {
+	font-size: 32px;
+	line-height: 1.15;
+	margin-bottom: 10px;
+}
+
+.hero-text .subtitle {
+	margin-bottom: 16px;
+}
+
+.promo-text {
+	padding-top: 62px;
+}
+
+.promo-text h2,
+.categories h2 {
+	font-size: 19px;
+	margin-bottom: 8px;
+}
+
+.benefits {
+	float: right;
+	width: 32.5%;
+}
+
+.benefit-box {
+	padding: 18px;
+	height: 144px;
+}
+
+.benefit-box h3,
+.cat-box h3 {
+	font-size: 15px;
+	margin-bottom: 6px;
+}
+
+.categories {
+	padding: 18px 20px;
+}
+
+.categories h2 {
+	margin-bottom: 14px;
+}
+
+.row {
+	margin: 0 -6px;
+}
+
+.cat-col,
+.product-col {
+	float: left;
+	width: 33.33%;
+	padding: 0 6px;
+}
+
+.cat-box {
+	border: 1px solid #e6e6e6;
+	padding: 14px;
+}
+
+.cat-box .subtitle {
+	margin-bottom: 12px;
+}
+
+.product-card img {
+	height: 220px;
+}
+
+.product-info {
+	padding: 10px 12px;
+	font-size: 13px;
+}
+
+.product-name {
+	float: left;
+}
+
+.product-price {
+	float: right;
+	font-weight: bold;
+}
+
+.benefits-mobile {
+	display: none;
+}
+
+@media (max-width: 1024px) {
+	.container {
+		width: 100%;
+	}
+}
+
+@media (max-width: 768px) {
+	.hero {
+		float: none;
+		width: 100%;
+	}
+
+	.hero-text {
+		width: 52%;
+	}
+
+	.hero-text h1 {
+		font-size: 26px;
+	}
+
+	.hero-img {
+		width: 45%;
+	}
+
+	.promo {
+		position: relative;
+		width: 49%;
+		padding-top: 80px;
+	}
+
+	.promo-text {
+		position: absolute;
+		top: 20px;
+		left: 20px;
+		right: 20px;
+		float: none;
+		width: auto;
+		padding-top: 0;
+	}
+
+	.promo-text h2 {
+		font-size: 16px;
+	}
+
+	.promo-img {
+		float: none;
+		width: 100%;
+	}
+
+	.promo-img img {
+		height: 220px;
+	}
+
+	.benefits {
+		width: 49%;
+	}
+
+	.benefit-box {
+		height: 99px;
+	}
+
+	.product-col {
+		width: 50%;
+	}
+}
+
+@media (max-width: 480px) {
+	header,
+	footer,
+	.hero {
+		text-align: center;
+	}
+
+	.logo,
+	nav,
+	.footer-left,
+	.footer-right,
+	.hero-text,
+	.hero-img,
+	.promo {
+		float: none;
+		width: 100%;
+	}
+
+	.logo,
+	.footer-left {
+		margin-bottom: 8px;
+	}
+
+	header a,
+	footer a {
+		margin: 0 7px;
+	}
+
+	.hero-text {
+		padding-top: 0;
+		margin-bottom: 16px;
+	}
+
+	.hero-text h1 {
+		font-size: 22px;
+	}
+
+	.benefits {
+		display: none;
+	}
+
+	.promo {
+		padding-top: 20px;
+	}
+
+	.promo-text {
+		position: static;
+		margin-top: 14px;
+	}
+
+	.promo-img img {
+		height: 200px;
+	}
+
+	.categories {
+		padding-bottom: 8px;
+	}
+
+	.cat-col {
+		width: 50%;
+		margin-bottom: 10px;
+	}
+
+	.product-col {
+		width: 100%;
+	}
+
+	.product-card img {
+		height: 260px;
+	}
+
+	.benefits-mobile {
+		display: block;
+	}
+
+	.benefits-mobile .benefit-box {
+		height: auto;
+		padding: 14px 16px;
+	}
+}
