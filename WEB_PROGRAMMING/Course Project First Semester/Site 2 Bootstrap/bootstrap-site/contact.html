@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти - MotoZone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand fs-4" href="index.html">
+          Moto<span class="brand-accent">Zone</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Превключване на навигацията">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-1">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Начало</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="guide.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Наръчник</a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="guide.html">Всички теми</a></li>
+                <li><a class="dropdown-item" href="guide.html#maintenance">Поддръжка на веригата</a></li>
+                <li><a class="dropdown-item" href="guide.html#gear">Защитна екипировка</a></li>
+                <li><a class="dropdown-item" href="guide.html#intervals">Сервизни интервали</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Галерия</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html">Контакти</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1 class="fw-bold mb-2">Контакти</h1>
+        <p class="lead text-light opacity-75 mb-0">
+          Свържете се с нас с въпроси за поддръжка, избор на екипировка или идеи за нови статии.
+        </p>
+      </div>
+    </section>
+
+    <div class="bg-white border-bottom py-2">
+      <div class="container">
+        <nav aria-label="Навигационна пътека">
+          <ol class="breadcrumb mb-0 small">
+            <li class="breadcrumb-item"><a href="index.html">Начало</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Контакти</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+
+    <div class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-lg-7 col-xl-8">
+            <section class="bg-white p-4 rounded-3 border">
+              <h2 class="h4 fw-bold mb-2">Изпратете запитване</h2>
+              <div class="accent-line mb-4"></div>
+
+              <form id="contactForm" novalidate>
+                <div class="mb-3">
+                  <label for="fullName" class="form-label fw-semibold">Име и фамилия</label>
+                  <input type="text" class="form-control" id="fullName" name="fullName" required minlength="2" placeholder="напр. Иван Петров">
+                  <div class="invalid-feedback">Моля, въведете име и фамилия (поне 2 символа).</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="email" class="form-label fw-semibold">Имейл адрес</label>
+                  <input type="email" class="form-control" id="email" name="email" required placeholder="name@example.com">
+                  <div class="invalid-feedback">Моля, въведете валиден имейл адрес.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="topic" class="form-label fw-semibold">Тема на запитването</label>
+                  <select class="form-select" id="topic" name="topic" required>
+                    <option value="">Избери тема</option>
+                    <option value="maintenance">Поддръжка на мотоциклет</option>
+                    <option value="gear">Избор на екипировка</option>
+                    <option value="article">Предложение за статия</option>
+                  </select>
+                  <div class="invalid-feedback">Моля, изберете тема на запитването.</div>
+                </div>
+
+                <fieldset class="mb-3">
+                  <legend class="col-form-label pt-0 fw-semibold">Опит с мотоциклети</legend>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="experience" id="expBeginner" value="beginner" checked>
+                    <label class="form-check-label" for="expBeginner">Начинаещ</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="experience" id="expIntermediate" value="intermediate">
+                    <label class="form-check-label" for="expIntermediate">Средно ниво</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="experience" id="expAdvanced" value="advanced">
+                    <label class="form-check-label" for="expAdvanced">Напреднал</label>
+                  </div>
+                </fieldset>
+
+                <div class="mb-3">
+                  <label for="message" class="form-label fw-semibold">Съобщение</label>
+                  <textarea class="form-control" id="message" name="message" rows="4" maxlength="300" minlength="10" required placeholder="Напишете вашия въпрос или предложение..."></textarea>
+                  <div class="invalid-feedback">Моля, въведете съобщение от поне 10 символа.</div>
+                  <div class="form-text"><span id="charCount">0</span> / 300 символа</div>
+                </div>
+
+                <div class="form-check mb-4">
+                  <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                  <label class="form-check-label" for="consent">
+                    Съгласен съм данните ми да се използват единствено за отговор на запитването.
+                  </label>
+                  <div class="invalid-feedback">Трябва да потвърдите съгласието си преди изпращане.</div>
+                </div>
+
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="submit" class="btn btn-accent px-4">Изпрати</button>
+                  <button type="reset" class="btn btn-outline-secondary px-4">Изчисти</button>
+                </div>
+
+                <div id="formSuccess" class="alert alert-success d-none mt-3 mb-0" role="alert">
+                  Благодарим ви! Вашето запитване беше прието успешно. Ще ви отговорим възможно най-скоро.
+                </div>
+              </form>
+            </section>
+          </div>
+
+          <aside class="col-12 col-lg-5 col-xl-4">
+            <div class="aside-box p-4 mb-4">
+              <h3 class="h5 fw-bold mb-3">Контактна информация</h3>
+              <ul class="list-unstyled small text-secondary mb-3">
+                <li class="mb-2"><strong>Имейл:</strong> info@motozone-guide.bg</li>
+                <li class="mb-2"><strong>Град:</strong> Пловдив, България</li>
+                <li><strong>Време за отговор:</strong> Пон - Пет, 09:00 - 18:00 ч.</li>
+              </ul>
+              <div class="alert alert-light border small mb-0" role="alert">
+                Стараем се да отговаряме на всички запитвания в рамките на 24 часа в работни дни.
+              </div>
+            </div>
+
+            <div class="aside-box p-4">
+              <h3 class="h5 fw-bold mb-3">Често задавани въпроси</h3>
+              <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                  <h4 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                      Колко често се смазва веригата?
+                    </button>
+                  </h4>
+                  <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body small text-secondary">
+                      Обикновено на всеки 500-700 км или веднага след каране в дъжд, след като веригата е почистена и подсушена.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h4 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                      Как да избера правилната каска?
+                    </button>
+                  </h4>
+                  <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body small text-secondary">
+                      Търсете актуален сертификат ECE 22.06, плътно прилягане без точки на натиск и надеждно Double-D закопчаване.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h4 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                      Кога се сменя спирачната течност?
+                    </button>
+                  </h4>
+                  <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body small text-secondary">
+                      Препоръчително е течността DOT 4 да се подменя на всеки 2 години, тъй като с времето поема влага и губи ефективност.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer py-4 mt-auto">
+    <div class="container">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-6 text-center text-md-start">
+          <strong>Moto<span class="brand-accent">Zone</span></strong> - Наръчник за спортни мотоциклети
+        </div>
+        <div class="col-md-6 text-center text-md-end small">
+          <a href="index.html" class="me-3">Начало</a>
+          <a href="guide.html" class="me-3">Наръчник</a>
+          <a href="gallery.html" class="me-3">Галерия</a>
+          <a href="contact.html" class="me-3">Контакти</a>
+          <span class="d-block d-sm-inline mt-2 mt-sm-0">© 2026 MotoZone</span>
+        </div>
+      </div>
+    </div>
+    <button type="button" id="backToTop" class="btn btn-accent back-to-top" aria-label="Върни в началото">↑</button>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
