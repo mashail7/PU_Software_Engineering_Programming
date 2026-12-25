@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="AI Изображение 1: Фотореалистичен студиен стил">
+  <defs>
+    <radialGradient id="spot" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0d0f14" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="body1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e63946"/>
+      <stop offset="100%" stop-color="#780000"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="#0d0f14"/>
+  <rect width="480" height="300" fill="url(#spot)"/>
+  <ellipse cx="240" cy="245" rx="170" ry="18" fill="#000000" opacity="0.65"/>
+  <circle cx="145" cy="195" r="42" fill="#111" stroke="#6c757d" stroke-width="7"/>
+  <circle cx="345" cy="195" r="42" fill="#111" stroke="#6c757d" stroke-width="7"/>
+  <path d="M130 135 L205 138 L242 108 L325 104 L374 146 L330 182 L215 182 L162 152 Z" fill="url(#body1)"/>
+  <path d="M312 104 L352 86 L370 112 L332 124 Z" fill="#adb5bd"/>
+  <text x="24" y="34" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">СТИЛ 1: ФОТОРЕАЛИЗЪМ / СТУДИО</text>
+</svg>

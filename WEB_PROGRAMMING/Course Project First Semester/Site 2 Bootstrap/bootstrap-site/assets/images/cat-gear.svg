@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Предпазна екипировка">
+  <rect width="400" height="220" fill="#1b1f2a"/>
+  <!-- Стилизирана каска -->
+  <path d="M125 145 C125 82, 165 50, 215 50 C268 50, 290 88, 286 135 L258 158 L145 158 Z" fill="#f8f9fa"/>
+  <path d="M210 78 L282 88 C286 105, 284 120, 275 130 L205 125 Z" fill="#14161d"/>
+  <path d="M215 84 L276 92 L272 118 L212 114 Z" fill="#e63946" opacity="0.85"/>
+  <path d="M136 136 L262 140" stroke="#f46036" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="195" cy="112" r="10" fill="#14161d" stroke="#e63946" stroke-width="3"/>
+  <text x="24" y="38" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">ЕКИПИРОВКА ECE 22.06</text>
+</svg>

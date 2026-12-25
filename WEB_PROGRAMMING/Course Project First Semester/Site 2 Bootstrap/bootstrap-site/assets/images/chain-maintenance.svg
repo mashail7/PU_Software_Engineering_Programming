@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-label="Схема за обтягане и смазване на верига">
+  <rect width="360" height="260" rx="14" fill="#181c26"/>
+  <circle cx="95" cy="135" r="44" fill="none" stroke="#adb5bd" stroke-width="9" stroke-dasharray="10 8"/>
+  <circle cx="95" cy="135" r="24" fill="#14161d" stroke="#e63946" stroke-width="4"/>
+  <circle cx="275" cy="135" r="26" fill="none" stroke="#adb5bd" stroke-width="7" stroke-dasharray="8 6"/>
+  <circle cx="275" cy="135" r="12" fill="#e63946"/>
+  <!-- Верига -->
+  <line x1="95" y1="91" x2="275" y2="109" stroke="#dee2e6" stroke-width="6" stroke-dasharray="10 4"/>
+  <path d="M95 179 Q185 196 275 161" fill="none" stroke="#f46036" stroke-width="6" stroke-dasharray="10 4"/>
+  <!-- Стрелка за хлабина -->
+  <line x1="185" y1="158" x2="185" y2="205" stroke="#ffd166" stroke-width="3"/>
+  <polygon points="185,152 179,163 191,163" fill="#ffd166"/>
+  <polygon points="185,212 179,201 191,201" fill="#ffd166"/>
+  <text x="180" y="34" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="700">ПРОФИЛАКТИКА НА ВЕРИГА</text>
+  <text x="185" y="236" text-anchor="middle" fill="#ffd166" font-family="sans-serif" font-size="14" font-weight="700">Хлабина: 25–35 мм</text>
+</svg>

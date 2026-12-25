@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="AI Изображение 2: Киберпънк неон стил">
+  <defs>
+    <linearGradient id="cyberBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#120428"/>
+      <stop offset="100%" stop-color="#2a0845"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#cyberBg)"/>
+  <!-- Неонов хоризонт -->
+  <rect x="40" y="70" width="52" height="120" fill="#1a0933" stroke="#00f5d4" stroke-width="2"/>
+  <rect x="112" y="50" width="65" height="140" fill="#1a0933" stroke="#ff007f" stroke-width="2"/>
+  <rect x="315" y="62" width="58" height="128" fill="#1a0933" stroke="#00f5d4" stroke-width="2"/>
+  <rect x="392" y="82" width="48" height="108" fill="#1a0933" stroke="#ff007f" stroke-width="2"/>
+  <line x1="0" y1="215" x2="480" y2="215" stroke="#00f5d4" stroke-width="3"/>
+  <line x1="0" y1="250" x2="480" y2="250" stroke="#ff007f" stroke-width="2" opacity="0.6"/>
+  <!-- Неонов силует -->
+  <circle cx="170" cy="195" r="34" fill="#120428" stroke="#00f5d4" stroke-width="5"/>
+  <circle cx="315" cy="195" r="34" fill="#120428" stroke="#00f5d4" stroke-width="5"/>
+  <path d="M160 150 L235 130 L315 148 L295 178 L195 178 Z" fill="#ff007f" opacity="0.9"/>
+  <text x="24" y="34" fill="#00f5d4" font-family="sans-serif" font-size="14" font-weight="700">СТИЛ 2: КИБЕРПЪНК НЕОН</text>
+</svg>

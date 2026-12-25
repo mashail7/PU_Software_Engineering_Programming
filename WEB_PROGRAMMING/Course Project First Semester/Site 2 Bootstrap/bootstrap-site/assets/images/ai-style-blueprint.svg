@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="AI Изображение 4: Технически чертеж">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="300" fill="#0b2545"/>
+  <rect width="480" height="300" fill="url(#grid)"/>
+  <circle cx="155" cy="195" r="42" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="155" cy="195" r="24" fill="none" stroke="#90e0ef" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <circle cx="335" cy="195" r="42" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="335" cy="195" r="24" fill="none" stroke="#90e0ef" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M155 195 L220 150 L290 150 L335 195 M120 132 L215 135 L255 106 L318 106 L355 142" fill="none" stroke="#ffffff" stroke-width="2.2"/>
+  <line x1="155" y1="252" x2="335" y2="252" stroke="#90e0ef" stroke-width="1.5"/>
+  <text x="245" y="270" text-anchor="middle" fill="#90e0ef" font-family="monospace" font-size="12">WHEELBASE: 1410 mm</text>
+  <text x="24" y="34" fill="#ffffff" font-family="monospace" font-size="14" font-weight="700">СТИЛ 4: ТЕХНИЧЕСКИ ЧЕРТЕЖ</text>
+</svg>
