@@ -90,6 +90,7 @@ main { flex: 1; }
 .guide-table thead th { border-bottom: 2px solid #e63946; }
 .gallery-video { aspect-ratio: 16 / 9; background-color: #14161d; object-fit: cover; }
 .video-meta { display: grid; gap: 0.35rem; }
+/* Атрибутен селектор */
 section[id], article[id] { scroll-margin-top: 5.5rem; }
 
 .site-footer { background-color: #14161d; color: rgba(255, 255, 255, 0.8); border-top: 3px solid #e63946; }

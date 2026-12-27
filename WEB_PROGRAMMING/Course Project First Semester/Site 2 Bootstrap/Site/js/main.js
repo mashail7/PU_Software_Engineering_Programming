@@ -4,12 +4,14 @@ const charCount = document.getElementById("charCount");
 const successAlert = document.getElementById("formSuccess");
 const backToTop = document.getElementById("backToTop");
 
+// Следи броя на символите в полето за съобщение
 if (message && charCount) {
   message.addEventListener("input", function () {
     charCount.textContent = message.value.length;
   });
 }
 
+// Валидира форм-а
 if (form) {
   form.addEventListener("submit", function (event) {
     event.preventDefault();
@@ -30,6 +32,7 @@ if (form) {
   });
 }
 
+// Следи дали присъства бутон backToTop и дали е кликнат
 if (backToTop) {
   backToTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
 }
