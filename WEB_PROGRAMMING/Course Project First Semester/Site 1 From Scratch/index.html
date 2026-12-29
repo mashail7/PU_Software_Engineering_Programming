@@ -1,9 +1,177 @@
 <!DOCTYPE html>
-<html>
+<html lang="bg">
 <head>
-    <title></title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RhodopeTrail – информационен сайт за планински маршрути, екопътеки и безопасно ходене в Родопите.">
+  <title>RhodopeTrail – Планински маршрути и екопътеки в Родопите</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+  <!-- Светъл sticky хедър с лого и навигация -->
+  <header class="site-header">
+    <nav class="container navbar" aria-label="Основна навигация">
+      <a class="brand" href="index.html">
+        <svg class="brand-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 19l6.5-11 4 6.5 2.5-3.5L21 19H3z"></path>
+        </svg>
+        <span>Rhodope<span class="brand-accent">Trail</span></span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Отвори менюто">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"></path>
+        </svg>
+      </button>
+
+      <ul class="nav-list" id="mainNav">
+        <li><a class="nav-link active" aria-current="page" href="index.html">Начало</a></li>
+        <li><a class="nav-link" href="trails.html">Маршрути</a></li>
+        <li><a class="nav-link" href="gallery.html">Галерия</a></li>
+        <li><a class="nav-link" href="contact.html">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Split-Hero секция -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">Планински преходи • Екопътеки • Безопасност</span>
+          <h1>Открийте спокойствието на Родопите стъпка по стъпка</h1>
+          <p class="hero-lead">
+            Проверени планински маршрути, практична подготовка за раницата и визуални разкази от най-живописните кътчета на Родопа планина.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn-amber" href="trails.html">Разгледай маршрутите</a>
+            <a class="btn btn-outline" href="gallery.html">Виж галерията</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img src="assets/images/hero-rhodopes.jpg" alt="Утринен изгрев над зелените била и боровите гори на Родопите">
+          <figcaption>Утринна пътека по билата на Западните Родопи</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Секция Защо да изберете Родопите -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Защо да изберете Родопите?</h2>
+          <p class="section-subtitle">
+            Меки планински очертания, ясна туристическа маркировка и маршрути, подходящи както за семейни разходки, така и за целодневни преходи.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="feature-card">
+            <h3>Достъпни маршрути</h3>
+            <p>
+              От кратки горски екопътеки около Смолян до по-дълги билни изкачвания над 2000 метра, всяка разходка може да се съобрази с темпото ви.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Природно разнообразие</h3>
+            <p>
+              Вековни смърчови гори, варовикови ждрела, водопади и панорамни площадки разкриват напълно различен пейзаж във всеки сезон.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Сигурна подготовка</h3>
+            <p>
+              Събрахме на едно място данни за денивелация, време за преход и практичен чеклист за раницата преди тръгване.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Компактна лента с 4 ключови факта -->
+    <div class="stats-band" aria-label="Ключови факти за Родопите">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">35+</span>
+          <span class="stat-label">Маркирани маршрута</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">1 250 м</span>
+          <span class="stat-label">Средна надморска височина</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">4 сезона</span>
+          <span class="stat-label">Подходящи за преход</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">18</span>
+          <span class="stat-label">Популярни хижи и заслони</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Преглед на 2 избрани маршрута в хоризонтални карти -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Избрани маршрути</h2>
+          <p class="section-subtitle">
+            Две от най-посещаваните родопски дестинации за пролетни и летни уикенд преходи.
+          </p>
+        </div>
+
+        <div class="featured-list">
+          <article class="horizontal-card">
+            <img src="assets/images/trail-canyon.jpg" alt="Дървен мост над планински поток по екопътека Каньонът на водопадите">
+            <div class="horizontal-card-body">
+              <span class="badge badge-medium">Средна трудност • 6.0 км</span>
+              <h3>Екопътека „Каньонът на водопадите“</h3>
+              <p>
+                Кръгов маршрут край Смолян по поречието на река Еленска с десетки дървени мостчета, наблюдателни площадки и живописни водопади сред прохладна борова гора.
+              </p>
+              <a class="btn btn-primary btn-sm" href="trails.html#trail-canyon">Виж детайли за маршрута</a>
+            </div>
+          </article>
+
+          <article class="horizontal-card">
+            <img src="assets/images/trail-orlovooko.jpg" alt="Панорамна гледка от площадка Орлово око над Буйновското ждрело">
+            <div class="horizontal-card-body">
+              <span class="badge badge-medium">Средна трудност • 8.4 км</span>
+              <h3>Панорамна площадка „Орлово око“</h3>
+              <p>
+                Изкачване от село Ягодина до връх Свети Илия (1563 м), откъдето специалната платформа разкрива гледка към Буйновското ждрело и далечните планински масиви.
+              </p>
+              <a class="btn btn-primary btn-sm" href="trails.html#trail-orlovooko">Виж детайли за маршрута</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Тъмнозелен футър -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>RhodopeTrail</strong> – Пътеводител за планински маршрути в Родопите
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Начало</a>
+        <a href="trails.html">Маршрути</a>
+        <a href="gallery.html">Галерия</a>
+        <a href="contact.html">Контакти</a>
+        <span>© 2026 RhodopeTrail</span>
+      </div>
+    </div>
+    <button type="button" id="backToTop" class="btn btn-amber back-to-top" aria-label="Върни в началото">↑</button>
+  </footer>
+
+  <script src="js/app.js"></script>
 </body>
 </html>
