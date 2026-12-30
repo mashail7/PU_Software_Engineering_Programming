@@ -3,151 +3,102 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Свържете се с RhodopeTrail за препоръки на планински маршрути, сигнали за маркировка и информация за преходи в Родопите.">
-  <title>RhodopeTrail – Контакти и запитване</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Свържете се с RhodopeTrail за препоръки на планински маршрути и информация за преходи в Родопите.">
+  <title>RhodopeTrail - Контакти и запитване</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Светъл sticky хедър с лого и навигация -->
   <header class="site-header">
-    <nav class="container navbar" aria-label="Основна навигация">
-      <a class="brand" href="index.html">
-        <svg class="brand-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M3 19l6.5-11 4 6.5 2.5-3.5L21 19H3z"></path>
-        </svg>
-        <span>Rhodope<span class="brand-accent">Trail</span></span>
-      </a>
-
-      <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Отвори менюто">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <path d="M3 6h18M3 12h18M3 18h18"></path>
-        </svg>
-      </button>
-
-      <ul class="nav-list" id="mainNav">
-        <li><a class="nav-link" href="index.html">Начало</a></li>
-        <li><a class="nav-link" href="trails.html">Маршрути</a></li>
-        <li><a class="nav-link" href="gallery.html">Галерия</a></li>
-        <li><a class="nav-link active" aria-current="page" href="contact.html">Контакти</a></li>
-      </ul>
-    </nav>
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Rhodope<span>Trail</span></a>
+      <button type="button" class="menu-btn" id="menuBtn">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Начало</a>
+        <a href="trails.html">Маршрути</a>
+        <a href="gallery.html">Галерия</a>
+        <a class="active" href="contact.html">Контакти</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <!-- Заглавна секция -->
-    <section class="page-header">
+    <section class="page-head">
       <div class="container">
         <h1>Контакти и запитване</h1>
         <p>
-          Пишете ни, ако търсите препоръка за маршрут според своя опит или желаете да подадете сигнал за състоянието на пътека.
+          Свържете се с нас, ако търсите препоръка за подходящ маршрут според вашия опит и свободно време. Можете да ни пишете и при забелязана повредена маркировка или промяна по някоя от пътеките.
         </p>
       </div>
     </section>
 
-    <!-- Навигационна пътека -->
-    <div class="breadcrumb-bar">
-      <div class="container">
-        <nav aria-label="Навигационна пътека">
-          <ol class="breadcrumb">
-            <li><a href="index.html">Начало</a></li>
-            <li aria-current="page">Контакти</li>
-          </ol>
-        </nav>
-      </div>
-    </div>
-
-    <!-- Двуколонно оформление: отляво информация, отдясно форма -->
     <div class="section">
-      <div class="container layout-contact">
-        <aside>
-          <section class="aside-box">
-            <h2>Информация за връзка</h2>
-            <ul class="contact-list">
-              <li><strong>Имейл:</strong> info@rhodopetrail.bg</li>
-              <li><strong>Телефон:</strong> +359 30 123 456</li>
-              <li><strong>Район:</strong> Смолян и Западни Родопи</li>
-              <li><strong>Отговори:</strong> Пон – Пет, 09:00 – 17:30 ч.</li>
-            </ul>
+      <div class="container contact-cols">
+        <aside class="box">
+          <h2>Информация за връзка</h2>
+          <ul class="contact-list">
+            <li><strong>Имейл:</strong> info@rhodopetrail.bg</li>
+            <li><strong>Телефон:</strong> +359 30 123 456</li>
+            <li><strong>Район:</strong> Смолян и Западни Родопи</li>
+            <li><strong>Работно време:</strong> Пон - Пет, 09:00 - 17:30 ч.</li>
+          </ul>
 
-            <div class="contact-advice">
-              <h3>Кога да се свържете с нас?</h3>
-              <ul class="tips-list">
-                <li><strong>Препоръка за маршрут:</strong> споделете колко часа планирате да ходите и с каква група сте.</li>
-                <li><strong>Повредена маркировка:</strong> опишете точното място или най-близкия ориентир по пътеката.</li>
-                <li><strong>Обновяване на информация:</strong> уведомете ни при промени в достъпа до хижа или водоизточник.</li>
-              </ul>
-            </div>
-          </section>
+          <h3>Кога да ни пишете?</h3>
+          <ul class="simple-list">
+            <li>За препоръка на маршрут според свободното ви време.</li>
+            <li>При забелязана повредена или липсваща маркировка.</li>
+            <li>За актуална информация около хижи и пътеки.</li>
+          </ul>
         </aside>
 
-        <section class="panel-box">
-          <h2 class="section-title">Изпратете запитване</h2>
-          <p class="section-subtitle">Всички полета са задължителни, за да можем да ви отговорим точно и полезно.</p>
-
-          <form id="contactForm" class="contact-form" novalidate>
-            <div class="form-group">
-              <label class="form-label" for="fullName">Име</label>
-              <input class="form-control" type="text" id="fullName" name="fullName" placeholder="Вашето име и фамилия" autocomplete="name" required>
-              <span class="error-message" id="fullNameError" aria-live="polite"></span>
+        <section class="box">
+          <h2>Изпратете запитване</h2>
+          <p class="section-intro">
+            Попълнете полетата по-долу с вашия въпрос, желана продължителност или предпочитан район в Родопите. Ще ви отговорим на посочения имейл с полезни насоки за маршрута.
+          </p>
+          <form id="contactForm">
+            <div class="form-row">
+              <label for="fullName">Име</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Вашето име и фамилия" required>
             </div>
 
-            <div class="form-group">
-              <label class="form-label" for="email">Имейл</label>
-              <input class="form-control" type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
-              <span class="error-message" id="emailError" aria-live="polite"></span>
+            <div class="form-row">
+              <label for="email">Имейл</label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required>
             </div>
 
-            <div class="form-group">
-              <label class="form-label" for="experience">Ниво на опит</label>
-              <select class="form-control" id="experience" name="experience" required>
+            <div class="form-row">
+              <label for="level">Ниво на опит</label>
+              <select id="level" name="level" required>
                 <option value="">Изберете ниво на опит</option>
                 <option value="beginner">Начинаещ</option>
                 <option value="intermediate">Средно напреднал</option>
                 <option value="advanced">Опитен</option>
               </select>
-              <span class="error-message" id="experienceError" aria-live="polite"></span>
             </div>
 
-            <div class="form-group">
-              <label class="form-label" for="message">Съобщение</label>
-              <textarea class="form-control" id="message" name="message" maxlength="400" placeholder="Опишете вашия въпрос, маршрут или сигнал (поне 10 символа)..." required></textarea>
-              <div class="form-meta">
-                <span class="error-message" id="messageError" aria-live="polite"></span>
-                <span><strong id="charCount">0</strong> / 400 символа</span>
-              </div>
+            <div class="form-row">
+              <label for="message">Съобщение</label>
+              <textarea id="message" name="message" rows="4" minlength="10" placeholder="Опишете вашия въпрос или маршрут (поне 10 символа)..." required></textarea>
             </div>
 
-            <div class="form-group">
-              <label class="checkbox-row">
-                <input type="checkbox" id="consent" name="consent" required>
-                <span>Съгласен съм въведените данни да се използват единствено за отговор на моето запитване.</span>
+            <div class="form-row">
+              <label class="checkbox-label">
+                <input type="checkbox" id="agree" name="agree" required>
+                <span>Съгласен съм данните ми да се използват за отговор на запитването.</span>
               </label>
-              <span class="error-message" id="consentError" aria-live="polite"></span>
             </div>
 
-            <div class="btn-group">
-              <button type="submit" class="btn btn-primary">Изпрати съобщението</button>
-              <button type="reset" class="btn btn-secondary">Изчисти</button>
-            </div>
-
-            <div class="form-success" id="formSuccess" role="status" hidden>
-              Благодарим ви! Вашето запитване беше изпратено успешно.
-            </div>
+            <button type="submit" class="btn">Изпрати</button>
+            <p id="formMessage"></p>
           </form>
         </section>
       </div>
     </div>
   </main>
 
-  <!-- Тъмнозелен футър -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>RhodopeTrail</strong> – Пътеводител за планински маршрути в Родопите
-      </div>
+      <div><strong>RhodopeTrail</strong> - Пътеводител за планински маршрути в Родопите</div>
       <div class="footer-links">
         <a href="index.html">Начало</a>
         <a href="trails.html">Маршрути</a>
@@ -156,7 +107,6 @@
         <span>© 2026 RhodopeTrail</span>
       </div>
     </div>
-    <button type="button" id="backToTop" class="btn btn-amber back-to-top" aria-label="Върни в началото">↑</button>
   </footer>
 
   <script src="js/app.js"></script>

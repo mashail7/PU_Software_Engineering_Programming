@@ -3,189 +3,157 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Списък и сравнение на маршрути и екопътеки в Родопите с интерактивен филтър по трудност и чеклист за раницата.">
-  <title>RhodopeTrail – Маршрути и екопътеки</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Списък и сравнение на маршрути и екопътеки в Родопите с локации в Google Maps и списък за раницата.">
+  <title>RhodopeTrail - Маршрути и екопътеки</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Светъл sticky хедър с лого и навигация -->
   <header class="site-header">
-    <nav class="container navbar" aria-label="Основна навигация">
-      <a class="brand" href="index.html">
-        <svg class="brand-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M3 19l6.5-11 4 6.5 2.5-3.5L21 19H3z"></path>
-        </svg>
-        <span>Rhodope<span class="brand-accent">Trail</span></span>
-      </a>
-
-      <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Отвори менюто">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <path d="M3 6h18M3 12h18M3 18h18"></path>
-        </svg>
-      </button>
-
-      <ul class="nav-list" id="mainNav">
-        <li><a class="nav-link" href="index.html">Начало</a></li>
-        <li><a class="nav-link active" aria-current="page" href="trails.html">Маршрути</a></li>
-        <li><a class="nav-link" href="gallery.html">Галерия</a></li>
-        <li><a class="nav-link" href="contact.html">Контакти</a></li>
-      </ul>
-    </nav>
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Rhodope<span>Trail</span></a>
+      <button type="button" class="menu-btn" id="menuBtn">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Начало</a>
+        <a class="active" href="trails.html">Маршрути</a>
+        <a href="gallery.html">Галерия</a>
+        <a href="contact.html">Контакти</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <!-- Заглавна секция -->
-    <section class="page-header">
+    <section class="page-head">
       <div class="container">
         <h1>Маршрути и подготовка</h1>
         <p>
-          Изберете подходяща екопътека или планински връх според трудността и проверете списъка с най-необходимата екипировка.
+          Изберете подходяща екопътека или планински връх според своя опит и свободно време. Преди тръгване проверете основните параметри на маршрута и списъка с най-необходимата екипировка за раницата.
         </p>
       </div>
     </section>
 
-    <!-- Навигационна пътека -->
-    <div class="breadcrumb-bar">
-      <div class="container">
-        <nav aria-label="Навигационна пътека">
-          <ol class="breadcrumb">
-            <li><a href="index.html">Начало</a></li>
-            <li aria-current="page">Маршрути</li>
-          </ol>
-        </nav>
-      </div>
-    </div>
-
-    <!-- Двуколонно оформление -->
     <div class="section">
-      <div class="container layout-two-col">
-        <section aria-labelledby="trailsHeading">
-          <div class="section-header">
-            <h2 class="section-title" id="trailsHeading">Планински маршрути в Родопите</h2>
-            <p class="section-subtitle">
-              Филтрирайте маршрутите по трудност или прегледайте обобщената сравнителна таблица под картите.
-            </p>
-          </div>
+      <div class="container two-cols">
+        <section>
+          <h2>Планински маршрути в Родопите</h2>
+          <p class="section-intro">
+            Кликнете върху някоя от картите по-долу, за да отворите точната начална точка на маршрута директно в Google Maps. Под картите ще намерите и обобщена таблица за бързо сравнение по дължина и трудност.
+          </p>
 
-          <!-- Интерактивен филтър по трудност -->
-          <div class="filter-bar">
-            <div class="filter-buttons" id="trailFilters" role="group" aria-label="Филтър по ниво на трудност">
-              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Всички</button>
-              <button type="button" class="filter-btn" data-filter="easy" aria-pressed="false">Лесен</button>
-              <button type="button" class="filter-btn" data-filter="medium" aria-pressed="false">Среден</button>
-              <button type="button" class="filter-btn" data-filter="hard" aria-pressed="false">Труден</button>
-            </div>
-            <p class="filter-count" id="trailCount" aria-live="polite">Показани маршрути: 6 от 6</p>
-          </div>
-
-          <!-- Карти с маршрути -->
-          <div class="trails-grid" id="trailsGrid">
-            <article class="card trail-card" id="trail-nevyastata" data-difficulty="easy">
-              <img class="trail-card-img" src="assets/images/trail-nevyastata.jpg" alt="Скална панорамна пътека Невястата над Смолян">
-              <div class="card-body">
-                <span class="badge badge-easy">Лесен</span>
-                <h3 class="card-title">Екопътека „Невястата“</h3>
-                <p class="card-text">
-                  Добре поддържана пътека над град Смолян с удобни дървени пейки, панорамни тераси и прохладна иглолистна гора.
-                </p>
-                <div class="trail-meta">
-                  <span>Дължина: 3.8 км</span>
-                  <span>Време: 1 ч. 30 мин.</span>
+          <div class="grid-2">
+            <article class="card trail-card" id="trail-nevyastata">
+              <a class="trail-link" href="https://www.google.com/maps/search/?api=1&amp;query=41.6016,24.6990" target="_blank" rel="noopener">
+                <img src="assets/images/trail-nevyastata.jpg" alt="Скална панорамна пътека Невястата над Смолян">
+                <div class="card-body">
+                  <span class="badge badge-easy">Лесен</span>
+                  <h3>Екопътека „Невястата“</h3>
+                  <p>
+                    Добре поддържана пътека над град Смолян с удобни дървени пейки, панорамни тераси и прохладна иглолистна гора.
+                  </p>
+                  <div class="trail-meta">
+                    <span>Дължина: 3.8 км - Време: 1 ч. 30 мин.</span>
+                    <span class="map-hint">Виж в Google Maps -></span>
+                  </div>
                 </div>
-              </div>
+              </a>
             </article>
 
-            <article class="card trail-card" id="trail-yagodina" data-difficulty="easy">
-              <img class="trail-card-img" src="assets/images/trail-yagodina.jpg" alt="Живописни скални стени край Ягодинската пещера и Буйновското ждрело">
-              <div class="card-body">
-                <span class="badge badge-easy">Лесен</span>
-                <h3 class="card-title">Ягодинска пещера и Буйновско ждрело</h3>
-                <p class="card-text">
-                  Крайречна разходка покрай стръмните варовикови отвеси на ждрелото с равен терен, подходяща за спокойна семейна обиколка.
-                </p>
-                <div class="trail-meta">
-                  <span>Дължина: 5.2 км</span>
-                  <span>Време: 1 ч. 45 мин.</span>
+            <article class="card trail-card" id="trail-yagodina">
+              <a class="trail-link" href="https://www.google.com/maps/search/?api=1&amp;query=41.6284,24.3294" target="_blank" rel="noopener">
+                <img src="assets/images/trail-yagodina.jpg" alt="Живописни скални стени край Ягодинската пещера и Буйновското ждрело">
+                <div class="card-body">
+                  <span class="badge badge-easy">Лесен</span>
+                  <h3>Ягодинска пещера и Буйновско ждрело</h3>
+                  <p>
+                    Крайречна разходка покрай стръмните варовикови отвеси на ждрелото с равен терен, подходяща за спокойна семейна обиколка.
+                  </p>
+                  <div class="trail-meta">
+                    <span>Дължина: 5.2 км - Време: 1 ч. 45 мин.</span>
+                    <span class="map-hint">Виж в Google Maps -></span>
+                  </div>
                 </div>
-              </div>
+              </a>
             </article>
 
-            <article class="card trail-card" id="trail-canyon" data-difficulty="medium">
-              <img class="trail-card-img" src="assets/images/trail-canyon.jpg" alt="Водопад и дървено мостче по екопътека Каньонът на водопадите">
-              <div class="card-body">
-                <span class="badge badge-medium">Среден</span>
-                <h3 class="card-title">Екопътека „Каньонът на водопадите“</h3>
-                <p class="card-text">
-                  Кръгов планински преход с десетки дървени мостове и над 40 малки и големи водопада по долината на река Еленска.
-                </p>
-                <div class="trail-meta">
-                  <span>Дължина: 6.0 км</span>
-                  <span>Време: 3 ч. 30 мин.</span>
+            <article class="card trail-card" id="trail-canyon">
+              <a class="trail-link" href="https://www.google.com/maps/search/?api=1&amp;query=41.5814,24.6590" target="_blank" rel="noopener">
+                <img src="assets/images/trail-canyon.jpg" alt="Водопад и дървено мостче по екопътека Каньонът на водопадите">
+                <div class="card-body">
+                  <span class="badge badge-medium">Среден</span>
+                  <h3>Екопътека „Каньонът на водопадите“</h3>
+                  <p>
+                    Кръгов планински преход с десетки дървени мостове и над 40 малки и големи водопада по долината на река Еленска.
+                  </p>
+                  <div class="trail-meta">
+                    <span>Дължина: 6.0 км - Време: 3 ч. 30 мин.</span>
+                    <span class="map-hint">Виж в Google Maps -></span>
+                  </div>
                 </div>
-              </div>
+              </a>
             </article>
 
-            <article class="card trail-card" id="trail-orlovooko" data-difficulty="medium">
-              <img class="trail-card-img" src="assets/images/trail-orlovooko.jpg" alt="Панорама от площадка Орлово око над Буйновското ждрело">
-              <div class="card-body">
-                <span class="badge badge-medium">Среден</span>
-                <h3 class="card-title">Площадка „Орлово око“</h3>
-                <p class="card-text">
-                  Пътека от село Ягодина до наблюдателната платформа на връх Свети Илия с широка панорама над целите Западни Родопи.
-                </p>
-                <div class="trail-meta">
-                  <span>Дължина: 8.4 км</span>
-                  <span>Време: 3 ч. 00 мин.</span>
+            <article class="card trail-card" id="trail-orlovooko">
+              <a class="trail-link" href="https://www.google.com/maps/search/?api=1&amp;query=41.6433,24.3390" target="_blank" rel="noopener">
+                <img src="assets/images/trail-orlovooko.jpg" alt="Панорама от площадка Орлово око над Буйновското ждрело">
+                <div class="card-body">
+                  <span class="badge badge-medium">Среден</span>
+                  <h3>Площадка „Орлово око“</h3>
+                  <p>
+                    Пътека от село Ягодина до наблюдателната платформа на връх Свети Илия с широка панорама над Западните Родопи.
+                  </p>
+                  <div class="trail-meta">
+                    <span>Дължина: 8.4 км - Време: 3 ч. 00 мин.</span>
+                    <span class="map-hint">Виж в Google Maps -></span>
+                  </div>
                 </div>
-              </div>
+              </a>
             </article>
 
-            <article class="card trail-card" id="trail-snezhanka" data-difficulty="hard">
-              <img class="trail-card-img" src="assets/images/trail-snezhanka.jpg" alt="Планински маршрут през борови гори към връх Снежанка">
-              <div class="card-body">
-                <span class="badge badge-hard">Труден</span>
-                <h3 class="card-title">Връх Снежанка (от Смолян)</h3>
-                <p class="card-text">
-                  Продължително изкачване покрай Смолянските езера и стръмните горски участъци до кулата на връх Снежанка (1926 м).
-                </p>
-                <div class="trail-meta">
-                  <span>Дължина: 13.5 км</span>
-                  <span>Време: 5 ч. 00 мин.</span>
+            <article class="card trail-card" id="trail-snezhanka">
+              <a class="trail-link" href="https://www.google.com/maps/search/?api=1&amp;query=41.6371,24.6785" target="_blank" rel="noopener">
+                <img src="assets/images/trail-snezhanka.jpg" alt="Планински маршрут през борови гори към връх Снежанка">
+                <div class="card-body">
+                  <span class="badge badge-hard">Труден</span>
+                  <h3>Връх Снежанка (от Смолян)</h3>
+                  <p>
+                    Продължително изкачване покрай Смолянските езера и стръмните горски участъци до кулата на връх Снежанка (1926 м).
+                  </p>
+                  <div class="trail-meta">
+                    <span>Дължина: 13.5 км - Време: 5 ч. 00 мин.</span>
+                    <span class="map-hint">Виж в Google Maps -></span>
+                  </div>
                 </div>
-              </div>
+              </a>
             </article>
 
-            <article class="card trail-card" id="trail-perelik" data-difficulty="hard">
-              <img class="trail-card-img" src="assets/images/trail-perelik.jpg" alt="Високопланински билен преход към връх Голям Перелик">
-              <div class="card-body">
-                <span class="badge badge-hard">Труден</span>
-                <h3 class="card-title">Връх Голям Перелик</h3>
-                <p class="card-text">
-                  Дълъг билен маршрут до най-високия родопски връх (2191 м), изискващ добра физическа форма и подготовка за ветровито време.
-                </p>
-                <div class="trail-meta">
-                  <span>Дължина: 15.5 км</span>
-                  <span>Време: 5 ч. 30 мин.</span>
+            <article class="card trail-card" id="trail-perelik">
+              <a class="trail-link" href="https://www.google.com/maps/search/?api=1&amp;query=41.6035,24.5744" target="_blank" rel="noopener">
+                <img src="assets/images/trail-perelik.jpg" alt="Високопланински билен преход към връх Голям Перелик">
+                <div class="card-body">
+                  <span class="badge badge-hard">Труден</span>
+                  <h3>Връх Голям Перелик</h3>
+                  <p>
+                    Дълъг билен маршрут до най-високия родопски връх (2191 м), изискващ добра физическа форма и подготовка за ветровито време.
+                  </p>
+                  <div class="trail-meta">
+                    <span>Дължина: 15.5 км - Време: 5 ч. 30 мин.</span>
+                    <span class="map-hint">Виж в Google Maps -></span>
+                  </div>
                 </div>
-              </div>
+              </a>
             </article>
           </div>
 
-          <!-- Таблица за сравнение на маршрутите -->
-          <div class="panel-box">
-            <h3 class="section-title">Сравнение на маршрутите</h3>
-            <div class="table-wrapper">
-              <table class="trail-table">
+          <div class="box table-box">
+            <h3>Сравнение на маршрутите</h3>
+            <div class="table-wrap">
+              <table>
                 <thead>
                   <tr>
-                    <th scope="col">Маршрут</th>
-                    <th scope="col">Дължина</th>
-                    <th scope="col">Денивелация</th>
-                    <th scope="col">Време за преход</th>
-                    <th scope="col">Ниво на трудност</th>
+                    <th>Маршрут</th>
+                    <th>Дължина</th>
+                    <th>Денивелация</th>
+                    <th>Време</th>
+                    <th>Трудност</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -194,42 +162,42 @@
                     <td>3.8 км</td>
                     <td>+180 м</td>
                     <td>1 ч. 30 мин.</td>
-                    <td><span class="badge badge-easy">Лесен</span></td>
+                    <td>Лесен</td>
                   </tr>
                   <tr>
                     <td>Ягодинска пещера и ждрелото</td>
                     <td>5.2 км</td>
                     <td>+160 м</td>
                     <td>1 ч. 45 мин.</td>
-                    <td><span class="badge badge-easy">Лесен</span></td>
+                    <td>Лесен</td>
                   </tr>
                   <tr>
                     <td>Каньонът на водопадите</td>
                     <td>6.0 км</td>
                     <td>+350 м</td>
                     <td>3 ч. 30 мин.</td>
-                    <td><span class="badge badge-medium">Среден</span></td>
+                    <td>Среден</td>
                   </tr>
                   <tr>
-                    <td>Панорамна площадка „Орлово око“</td>
+                    <td>Площадка „Орлово око“</td>
                     <td>8.4 км</td>
                     <td>+490 м</td>
                     <td>3 ч. 00 мин.</td>
-                    <td><span class="badge badge-medium">Среден</span></td>
+                    <td>Среден</td>
                   </tr>
                   <tr>
                     <td>Връх Снежанка (от Смолян)</td>
                     <td>13.5 км</td>
                     <td>+820 м</td>
                     <td>5 ч. 00 мин.</td>
-                    <td><span class="badge badge-hard">Труден</span></td>
+                    <td>Труден</td>
                   </tr>
                   <tr>
                     <td>Връх Голям Перелик</td>
                     <td>15.5 км</td>
                     <td>+760 м</td>
                     <td>5 ч. 30 мин.</td>
-                    <td><span class="badge badge-hard">Труден</span></td>
+                    <td>Труден</td>
                   </tr>
                 </tbody>
               </table>
@@ -237,84 +205,36 @@
           </div>
         </section>
 
-        <!-- Страничен панел с интерактивен чеклист -->
         <aside>
-          <section class="aside-box" id="backpackChecklist">
+          <div class="box">
             <h2>Какво да сложа в раницата</h2>
-            <div class="checklist-header">
-              <span>Подготвена екипировка:</span>
-              <span id="backpackCount" aria-live="polite">0 от 6</span>
-            </div>
-            <div class="progress-track" aria-hidden="true">
-              <div class="progress-fill" id="backpackProgress"></div>
-            </div>
-
-            <ul class="backpack-list" id="backpackList">
-              <li>
-                <label class="backpack-item">
-                  <input type="checkbox" class="backpack-check">
-                  <span>Вода (минимум 1.5 литра)</span>
-                </label>
-              </li>
-              <li>
-                <label class="backpack-item">
-                  <input type="checkbox" class="backpack-check">
-                  <span>Ветроустойчиво / дъждобранно яке</span>
-                </label>
-              </li>
-              <li>
-                <label class="backpack-item">
-                  <input type="checkbox" class="backpack-check">
-                  <span>Удобни туристически обувки</span>
-                </label>
-              </li>
-              <li>
-                <label class="backpack-item">
-                  <input type="checkbox" class="backpack-check">
-                  <span>Компактна аптечка за първа помощ</span>
-                </label>
-              </li>
-              <li>
-                <label class="backpack-item">
-                  <input type="checkbox" class="backpack-check">
-                  <span>Напълно зареден телефон</span>
-                </label>
-              </li>
-              <li>
-                <label class="backpack-item">
-                  <input type="checkbox" class="backpack-check">
-                  <span>Челник или фенерче</span>
-                </label>
-              </li>
+            <ul class="simple-list">
+              <li>Вода (минимум 1.5 литра)</li>
+              <li>Ветроустойчиво или дъждобранно яке</li>
+              <li>Удобни туристически обувки</li>
+              <li>Компактна аптечка за първа помощ</li>
+              <li>Напълно зареден телефон</li>
+              <li>Челник или фенерче</li>
             </ul>
+          </div>
 
-            <p class="checklist-done" id="backpackDone" hidden>
-              Раницата е напълно готова! Приятен и сигурен преход.
-            </p>
-
-            <button type="button" class="btn btn-secondary btn-sm btn-full" id="resetBackpack">Изчисти списъка</button>
-          </section>
-
-          <section class="aside-box">
+          <div class="box">
             <h2>Полезни правила на пътеката</h2>
-            <ul class="tips-list">
+            <ul class="simple-list">
               <li>Проверявайте планинската прогноза ден преди тръгване.</li>
               <li>Споделете с близък човек маршрута и очаквания час на връщане.</li>
-              <li>Следвайте официалната лентова маркировка и не се отклонявайте в гъсти участъци.</li>
+              <li>Следвайте официалната маркировка и не се отклонявайте от пътеката.</li>
               <li>Събирайте отпадъците си обратно в раницата, за да пазим природата чиста.</li>
             </ul>
-          </section>
+          </div>
         </aside>
       </div>
     </div>
   </main>
 
-  <!-- Тъмнозелен футър -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>RhodopeTrail</strong> – Пътеводител за планински маршрути в Родопите
-      </div>
+      <div><strong>RhodopeTrail</strong> - Пътеводител за планински маршрути в Родопите</div>
       <div class="footer-links">
         <a href="index.html">Начало</a>
         <a href="trails.html">Маршрути</a>
@@ -323,7 +243,6 @@
         <span>© 2026 RhodopeTrail</span>
       </div>
     </div>
-    <button type="button" id="backToTop" class="btn btn-amber back-to-top" aria-label="Върни в началото">↑</button>
   </footer>
 
   <script src="js/app.js"></script>

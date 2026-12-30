@@ -3,124 +3,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AI видео разкази и галерия с природни пейзажи от Родопите с интерактивен модален преглед на снимките.">
-  <title>RhodopeTrail – AI Видео и фото галерия</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Видео разкази и фото галерия с природни пейзажи от Родопите.">
+  <title>RhodopeTrail - Видео и фото галерия</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Светъл sticky хедър с лого и навигация -->
   <header class="site-header">
-    <nav class="container navbar" aria-label="Основна навигация">
-      <a class="brand" href="index.html">
-        <svg class="brand-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M3 19l6.5-11 4 6.5 2.5-3.5L21 19H3z"></path>
-        </svg>
-        <span>Rhodope<span class="brand-accent">Trail</span></span>
-      </a>
-
-      <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Отвори менюто">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <path d="M3 6h18M3 12h18M3 18h18"></path>
-        </svg>
-      </button>
-
-      <ul class="nav-list" id="mainNav">
-        <li><a class="nav-link" href="index.html">Начало</a></li>
-        <li><a class="nav-link" href="trails.html">Маршрути</a></li>
-        <li><a class="nav-link active" aria-current="page" href="gallery.html">Галерия</a></li>
-        <li><a class="nav-link" href="contact.html">Контакти</a></li>
-      </ul>
-    </nav>
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Rhodope<span>Trail</span></a>
+      <button type="button" class="menu-btn" id="menuBtn">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Начало</a>
+        <a href="trails.html">Маршрути</a>
+        <a class="active" href="gallery.html">Галерия</a>
+        <a href="contact.html">Контакти</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <!-- Заглавна секция -->
-    <section class="page-header">
+    <section class="page-head">
       <div class="container">
-        <h1>AI Видео и фото галерия</h1>
+        <h1>Видео и фото галерия</h1>
         <p>
-          Кратки AI видео разкази за планинските маршрути и колекция от генерирани пейзажи из Родопите.
+          Събрахме на едно място кратки видео клипове от родопските пътеки и селекция от живописни природни кадри. Разгледайте атмосферата на планината през различните часове на деня и сезоните.
         </p>
       </div>
     </section>
 
-    <!-- Навигационна пътека -->
-    <div class="breadcrumb-bar">
+    <section class="section">
       <div class="container">
-        <nav aria-label="Навигационна пътека">
-          <ol class="breadcrumb">
-            <li><a href="index.html">Начало</a></li>
-            <li aria-current="page">Галерия</li>
-          </ol>
-        </nav>
-      </div>
-    </div>
-
-    <!-- Секция AI Видео разкази (2 колони на десктоп) -->
-    <section class="section" id="videos">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">AI Видео разкази</h2>
-          <p class="section-subtitle">
-            Локални MP4 клипове с ръчно пускане, обложка и кратко описание на маршрута или природната гледка.
-          </p>
-        </div>
+        <h2>Видео разкази</h2>
+        <p class="section-intro">
+          Кратки видео клипове с полезна информация за особеностите на терена, преходите и панорамните гледки. Те ще ви дадат по-ясна представа какво да очаквате преди да поемете по избраната пътека.
+        </p>
 
         <div class="grid-2">
           <article class="card">
-            <video class="video-player" controls preload="metadata" poster="assets/images/hero-rhodopes.jpg">
-              <source src="assets/videos/rhodope-sunrise.mp4" type="video/mp4">
+            <video controls preload="metadata">
+              <source src="assets/videos/rhodope-sunrise.mp4#t=0.5" type="video/mp4">
               Вашият браузър не поддържа HTML5 видео.
             </video>
             <div class="card-body">
-              <span class="badge badge-easy">Изгрев • 01:10</span>
-              <h3 class="card-title">Утро над родопските била</h3>
-              <p class="card-text">
+              <span class="badge badge-easy">Изгрев - 01:10</span>
+              <h3>Утро над родопските била</h3>
+              <p>
                 Спокойна разходка в ранните часове над боровите долини, докато утринната мъгла се разсейва под първите слънчеви лъчи.
               </p>
             </div>
           </article>
 
           <article class="card">
-            <video class="video-player" controls preload="metadata" poster="assets/images/trail-canyon.jpg">
-              <source src="assets/videos/waterfall-canyon.mp4" type="video/mp4">
+            <video controls preload="metadata">
+              <source src="assets/videos/waterfall-canyon.mp4#t=0.5" type="video/mp4">
               Вашият браузър не поддържа HTML5 видео.
             </video>
             <div class="card-body">
-              <span class="badge badge-medium">Екопътека • 01:15</span>
-              <h3 class="card-title">По мостовете на Каньона</h3>
-              <p class="card-text">
+              <span class="badge badge-medium">Екопътека - 01:15</span>
+              <h3>По мостовете на Каньона</h3>
+              <p>
                 Кратък преход покрай планинските потоци и прохладните каскади по екопътека „Каньонът на водопадите“ край Смолян.
               </p>
             </div>
           </article>
 
           <article class="card">
-            <video class="video-player" controls preload="metadata" poster="assets/images/trail-orlovooko.jpg">
-              <source src="assets/videos/orlovooko-view.mp4" type="video/mp4">
+            <video controls preload="metadata">
+              <source src="assets/videos/orlovooko-view.mp4#t=0.5" type="video/mp4">
               Вашият браузър не поддържа HTML5 видео.
             </video>
             <div class="card-body">
-              <span class="badge badge-medium">Панорама • 01:05</span>
-              <h3 class="card-title">Гледка от „Орлово око“</h3>
-              <p class="card-text">
+              <span class="badge badge-medium">Панорама - 01:05</span>
+              <h3>Гледка от „Орлово око“</h3>
+              <p>
                 Визуален разказ от платформата над Буйновското ждрело с поглед към околните ридове в златния час преди залез.
               </p>
             </div>
           </article>
 
           <article class="card">
-            <video class="video-player" controls preload="metadata" poster="assets/images/trail-perelik.jpg">
-              <source src="assets/videos/mountain-prep.mp4" type="video/mp4">
+            <video controls preload="metadata">
+              <source src="assets/videos/mountain-prep.mp4#t=0.5" type="video/mp4">
               Вашият браузър не поддържа HTML5 видео.
             </video>
             <div class="card-body">
-              <span class="badge badge-hard">Съвети • 01:20</span>
-              <h3 class="card-title">Подготовка за високите върхове</h3>
-              <p class="card-text">
+              <span class="badge badge-hard">Съвети - 01:20</span>
+              <h3>Подготовка за високите върхове</h3>
+              <p>
                 Как да изберете обувки, да разпределите тежестта в раницата и да следите маркировката при по-дълги преходи.
               </p>
             </div>
@@ -129,74 +98,59 @@
       </div>
     </section>
 
-    <!-- Секция Генерирани пейзажи (3 колони на десктоп) -->
-    <section class="section section-tight" id="landscapes">
+    <section class="section">
       <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Генерирани пейзажи</h2>
-          <p class="section-subtitle">
-            Кликнете върху някоя от снимките, за да я отворите в голям прозорец за по-детайлен преглед.
-          </p>
-        </div>
+        <h2>Природни пейзажи</h2>
+        <p class="section-intro">
+          Подбрани кадри от едни от най-красивите кътчета, ждрела, езера и старинни села в Родопите. Всяка снимка показва различно природно лице на планината от утринната мъгла до есенните гори.
+        </p>
 
         <div class="grid-3">
-          <figure class="gallery-figure">
-            <button type="button" class="gallery-trigger" data-full="assets/images/hero-rhodopes.jpg" data-caption="Утринен изгрев над родопските била">
-              <img src="assets/images/hero-rhodopes.jpg" alt="Утринен изгрев над зелените гори и пътека в Родопите">
-            </button>
-            <figcaption class="gallery-caption">
-              <h3>Изгрев на билото</h3>
-              <p>Тихото утро над смърчовите масиви и долината под тях.</p>
+          <figure class="card">
+            <img src="assets/images/gallery-smolyan-lakes.jpg" alt="Смолянските езера сред вековни смърчови гори в Родопите">
+            <figcaption class="card-body">
+              <h3>Смолянските езера</h3>
+              <p>Спокойни планински езера сред вековни смърчови гори.</p>
             </figcaption>
           </figure>
 
-          <figure class="gallery-figure">
-            <button type="button" class="gallery-trigger" data-full="assets/images/trail-canyon.jpg" data-caption="Каньонът на водопадите – горска екопътека">
-              <img src="assets/images/trail-canyon.jpg" alt="Дървен мост и водопад в гористия каньон край Смолян">
-            </button>
-            <figcaption class="gallery-caption">
-              <h3>Каньонът на водопадите</h3>
-              <p>Бистри води и покрити с мъх камъни в сърцето на гората.</p>
+          <figure class="card">
+            <img src="assets/images/gallery-devils-bridge.jpg" alt="Старинен каменен Дяволски мост над река Арда край Ардино">
+            <figcaption class="card-body">
+              <h3>Дяволският мост край Ардино</h3>
+              <p>Старинен каменен мост над река Арда в Родопите.</p>
             </figcaption>
           </figure>
 
-          <figure class="gallery-figure">
-            <button type="button" class="gallery-trigger" data-full="assets/images/trail-nevyastata.jpg" data-caption="Скален венец по екопътека Невястата">
-              <img src="assets/images/trail-nevyastata.jpg" alt="Скална тераса и пътека Невястата над смолянската долина">
-            </button>
-            <figcaption class="gallery-caption">
-              <h3>Екопътека „Невястата“</h3>
-              <p>Топла следобедна светлина по скалните откоси над града.</p>
+          <figure class="card">
+            <img src="assets/images/gallery-wonderful-bridges.jpg" alt="Природни скални арки Чудните мостове в гориста родопска долина">
+            <figcaption class="card-body">
+              <h3>Чудните мостове</h3>
+              <p>Природни скални арки в гориста долина.</p>
             </figcaption>
           </figure>
 
-          <figure class="gallery-figure">
-            <button type="button" class="gallery-trigger" data-full="assets/images/trail-orlovooko.jpg" data-caption="Панорама от площадка Орлово око">
-              <img src="assets/images/trail-orlovooko.jpg" alt="Висока планинска гледка от Орлово око към родопски ждрела">
-            </button>
-            <figcaption class="gallery-caption">
-              <h3>Орлово око</h3>
-              <p>Височинна перспектива над Буйновското ждрело при залез.</p>
+          <figure class="card">
+            <img src="assets/images/gallery-shiroka-laka.jpg" alt="Стари родопски къщи с каменни покриви в село Широка лъка">
+            <figcaption class="card-body">
+              <h3>Широка лъка</h3>
+              <p>Стари родопски къщи с каменни покриви на фона на планината.</p>
             </figcaption>
           </figure>
 
-          <figure class="gallery-figure">
-            <button type="button" class="gallery-trigger" data-full="assets/images/trail-snezhanka.jpg" data-caption="Пътеката към връх Снежанка">
-              <img src="assets/images/trail-snezhanka.jpg" alt="Лятна планинска пътека сред поляни и борове към връх Снежанка">
-            </button>
-            <figcaption class="gallery-caption">
-              <h3>Към връх Снежанка</h3>
-              <p>Открити билни поляни и ясно небе над 1900 метра.</p>
+          <figure class="card">
+            <img src="assets/images/gallery-trigrad-gorge.jpg" alt="Тесен път и планинска река между отвесните скали на Триградското ждрело">
+            <figcaption class="card-body">
+              <h3>Триградското ждрело</h3>
+              <p>Тесен път и река между високи отвесни скали.</p>
             </figcaption>
           </figure>
 
-          <figure class="gallery-figure">
-            <button type="button" class="gallery-trigger" data-full="assets/images/trail-yagodina.jpg" data-caption="Варовикови скали край Ягодина и Триград">
-              <img src="assets/images/trail-yagodina.jpg" alt="Отвесни скални стени и река в района на Ягодина и Триград">
-            </button>
-            <figcaption class="gallery-caption">
-              <h3>Триград и Ягодина</h3>
-              <p>Дълбоките карстови клисури на Западните Родопи.</p>
+          <figure class="card">
+            <img src="assets/images/gallery-autumn-forest.jpg" alt="Есенни гори в златни и зелени багри по склоновете на Родопите">
+            <figcaption class="card-body">
+              <h3>Есен в Родопите</h3>
+              <p>Планински склонове в златни и зелени есенни цветове.</p>
             </figcaption>
           </figure>
         </div>
@@ -204,23 +158,9 @@
     </section>
   </main>
 
-  <!-- Модален прозорец (Lightbox) за снимките -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
-    <div class="lightbox-dialog">
-      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Затвори прозореца">×</button>
-      <figure class="lightbox-figure">
-        <img class="lightbox-img" id="lightboxImg" src="assets/images/hero-rhodopes.jpg" alt="Увеличен пейзаж от галерията">
-        <figcaption class="lightbox-caption" id="lightboxCaption">Преглед на пейзаж</figcaption>
-      </figure>
-    </div>
-  </div>
-
-  <!-- Тъмнозелен футър -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>RhodopeTrail</strong> – Пътеводител за планински маршрути в Родопите
-      </div>
+      <div><strong>RhodopeTrail</strong> - Пътеводител за планински маршрути в Родопите</div>
       <div class="footer-links">
         <a href="index.html">Начало</a>
         <a href="trails.html">Маршрути</a>
@@ -229,7 +169,6 @@
         <span>© 2026 RhodopeTrail</span>
       </div>
     </div>
-    <button type="button" id="backToTop" class="btn btn-amber back-to-top" aria-label="Върни в началото">↑</button>
   </footer>
 
   <script src="js/app.js"></script>
