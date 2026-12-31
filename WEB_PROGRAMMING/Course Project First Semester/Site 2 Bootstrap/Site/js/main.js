@@ -32,7 +32,17 @@ if (form) {
   });
 }
 
-// Следи дали присъства бутон backToTop и дали е кликнат
+// Следи дали присъства бутон backToTop, видимостта при скрол и клика
 if (backToTop) {
+  const toggleBackToTop = function () {
+    if (window.scrollY > 300) {
+      backToTop.classList.add("is-visible");
+    } else {
+      backToTop.classList.remove("is-visible");
+    }
+  };
+
+  toggleBackToTop();
+  window.addEventListener("scroll", toggleBackToTop, { passive: true });
   backToTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
 }
